@@ -8,7 +8,7 @@ export default function Hero() {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img 
-          src="/attached_assets/001.jpg" 
+          src="/003.jpg" 
           alt="Luxury Event" 
           className="w-full h-full object-cover"
         />
@@ -25,9 +25,9 @@ export default function Hero() {
           {/* Logo */}
           <div className="flex justify-center mb-8">
             <img 
-              src="/attached_assets/logo.jpg" 
+              src="/logo.jpg" 
               alt="Regal Events Planners Logo" 
-              className="h-32 w-32 md:h-40 md:w-40 object-contain rounded-full shadow-xl"
+              className="h-32 w-32 md:h-40 md:w-40 object-contain rounded-full shadow-xl bg-black"
               data-testid="img-hero-logo"
             />
           </div>

@@ -23,9 +23,9 @@ export default function Navbar() {
           <Link href="/">
             <div className="flex items-center gap-3 hover-elevate active-elevate-2 px-2 py-1 rounded-md -ml-2 cursor-pointer" data-testid="link-home-logo">
               <img 
-                src="/attached_assets/logo.jpg" 
+                src="/logo.jpg" 
                 alt="Regal Events Planners Logo" 
-                className="h-12 w-12 object-contain rounded-full"
+                className="h-12 w-12 object-contain rounded-full bg-black"
               />
               <span className="font-serif text-xl font-bold text-primary hidden sm:block">
                 Regal Events

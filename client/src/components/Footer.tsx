@@ -10,9 +10,9 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-3 mb-4">
               <img 
-                src="/attached_assets/logo.jpg" 
+                src="/logo.jpg" 
                 alt="Regal Events Planners" 
-                className="h-12 w-12 object-contain rounded-full"
+                className="h-12 w-12 object-contain rounded-full bg-black"
               />
               <h3 className="font-serif text-xl font-bold text-primary">Regal Events</h3>
             </div>
