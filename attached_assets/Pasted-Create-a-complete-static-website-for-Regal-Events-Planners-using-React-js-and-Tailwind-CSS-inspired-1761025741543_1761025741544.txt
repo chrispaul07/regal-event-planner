@@ -1,0 +1,108 @@
+Create a complete static website for Regal Events Planners using React.js and Tailwind CSS, inspired by the attached logo (logo.jpg).
+
+🏛 Brand Identity & Theme:
+
+Use the logo (logo.jpg) as the brand centerpiece — place it in the navbar and hero section.
+
+Primary colors:
+
+Royal Purple: #2C004E
+
+Gold: #D4AF37
+
+White: #FFFFFF
+
+Backgrounds should be deep royal purple, with gold and white typography for a regal, elegant feel.
+
+Typography:
+
+Headings: Playfair Display (elegant serif)
+
+Body: Poppins (clean sans-serif)
+
+Add soft fade-in animations and hover transitions using Framer Motion or Tailwind’s built-in transitions.
+
+🖥️ Pages & Layout:
+Implement five pages with smooth React Router navigation:
+
+Home (Home.jsx)
+
+Hero section featuring the logo, tagline “Turning Your Vision Into Reality,” and call-to-action buttons (“View Services” / “Contact Us”).
+
+Sub-sections for “Why Choose Us” and “Our Promise.”
+
+About (About.jsx)
+
+Story of the company, mission, and values.
+
+Profile cards for key team members.
+
+Elegant gold dividers and subtle background gradients.
+
+Services (Services.jsx)
+
+Grid or card layout listing services:
+
+Wedding Planning
+
+Corporate Events
+
+Private Celebrations
+
+Destination Events
+
+Use gold icons or outline illustrations with short text.
+
+Gallery (Gallery.jsx)
+
+Responsive grid of event photos (use placeholders from Unsplash).
+
+Lightbox/modal preview on click.
+
+Purple overlay and gold hover borders.
+
+Contact (Contact.jsx)
+
+Elegant form with fields for Name, Email, and Message.
+
+Include address, phone number, and a Google Map embed.
+
+Form styled with gold borders and white input backgrounds.
+
+📁 File Structure:
+
+src/
+  components/
+    Navbar.jsx
+    Footer.jsx
+    Hero.jsx
+    ServiceCard.jsx
+    GalleryItem.jsx
+  pages/
+    Home.jsx
+    About.jsx
+    Services.jsx
+    Gallery.jsx
+    Contact.jsx
+  assets/
+    logo.jpg
+  App.jsx
+  index.jsx
+
+
+💡 Functional & Design Notes:
+
+Navigation via React Router v6.
+
+Responsive on all devices (Tailwind grid/flexbox).
+
+Sticky navbar and consistent footer.
+
+Smooth scroll, section fade-ins (Framer Motion).
+
+SEO meta tags + favicon.
+
+Deploy-ready for Replit, Vercel, or Netlify.
+
+🎯 Goal:
+Build a luxurious, elegant, and mobile-friendly React.js + Tailwind CSS website that visually reflects the sophistication of Regal Events Planners, using the provided gold-and-purple logo as the design foundation.
