@@ -27,24 +27,24 @@ export default function Footer() {
             <h4 className="font-serif text-lg font-semibold mb-4 text-foreground">Quick Links</h4>
             <div className="flex flex-col gap-2">
               <Link href="/about">
-                <a className="text-muted-foreground hover:text-primary transition-colors text-sm" data-testid="link-footer-about">
+                <span className="text-muted-foreground hover:text-primary transition-colors text-sm cursor-pointer" data-testid="link-footer-about">
                   About Us
-                </a>
+                </span>
               </Link>
               <Link href="/services">
-                <a className="text-muted-foreground hover:text-primary transition-colors text-sm" data-testid="link-footer-services">
+                <span className="text-muted-foreground hover:text-primary transition-colors text-sm cursor-pointer" data-testid="link-footer-services">
                   Our Services
-                </a>
+                </span>
               </Link>
               <Link href="/gallery">
-                <a className="text-muted-foreground hover:text-primary transition-colors text-sm" data-testid="link-footer-gallery">
+                <span className="text-muted-foreground hover:text-primary transition-colors text-sm cursor-pointer" data-testid="link-footer-gallery">
                   Gallery
-                </a>
+                </span>
               </Link>
               <Link href="/contact">
-                <a className="text-muted-foreground hover:text-primary transition-colors text-sm" data-testid="link-footer-contact">
+                <span className="text-muted-foreground hover:text-primary transition-colors text-sm cursor-pointer" data-testid="link-footer-contact">
                   Contact Us
-                </a>
+                </span>
               </Link>
             </div>
           </div>
@@ -69,15 +69,15 @@ export default function Footer() {
 
             {/* Social Media */}
             <div className="flex items-center gap-2 mt-4">
-              <a href="#" className="hover-elevate active-elevate-2 p-2 rounded-md" data-testid="link-social-facebook">
+              <button className="hover-elevate active-elevate-2 p-2 rounded-md" data-testid="link-social-facebook">
                 <Facebook className="h-5 w-5 text-primary" />
-              </a>
-              <a href="#" className="hover-elevate active-elevate-2 p-2 rounded-md" data-testid="link-social-instagram">
+              </button>
+              <button className="hover-elevate active-elevate-2 p-2 rounded-md" data-testid="link-social-instagram">
                 <Instagram className="h-5 w-5 text-primary" />
-              </a>
-              <a href="#" className="hover-elevate active-elevate-2 p-2 rounded-md" data-testid="link-social-twitter">
+              </button>
+              <button className="hover-elevate active-elevate-2 p-2 rounded-md" data-testid="link-social-twitter">
                 <Twitter className="h-5 w-5 text-primary" />
-              </a>
+              </button>
             </div>
           </div>
         </div>

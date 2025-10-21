@@ -21,7 +21,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link href="/">
-            <a className="flex items-center gap-3 hover-elevate active-elevate-2 px-2 py-1 rounded-md -ml-2" data-testid="link-home-logo">
+            <div className="flex items-center gap-3 hover-elevate active-elevate-2 px-2 py-1 rounded-md -ml-2 cursor-pointer" data-testid="link-home-logo">
               <img 
                 src="/attached_assets/logo.jpg" 
                 alt="Regal Events Planners Logo" 
@@ -30,22 +30,21 @@ export default function Navbar() {
               <span className="font-serif text-xl font-bold text-primary hidden sm:block">
                 Regal Events
               </span>
-            </a>
+            </div>
           </Link>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-1">
             {navLinks.map((link) => (
-              <Link key={link.path} href={link.path}>
-                <a data-testid={`link-nav-${link.label.toLowerCase()}`}>
-                  <Button
-                    variant="ghost"
-                    className={location === link.path ? "text-primary font-semibold" : ""}
-                  >
-                    {link.label}
-                  </Button>
-                </a>
-              </Link>
+              <Button
+                key={link.path}
+                variant="ghost"
+                className={location === link.path ? "text-primary font-semibold" : ""}
+                data-testid={`link-nav-${link.label.toLowerCase()}`}
+                asChild
+              >
+                <Link href={link.path}>{link.label}</Link>
+              </Button>
             ))}
           </div>
 
@@ -66,19 +65,16 @@ export default function Navbar() {
           <div className="md:hidden py-4 border-t border-border">
             <div className="flex flex-col gap-2">
               {navLinks.map((link) => (
-                <Link key={link.path} href={link.path}>
-                  <a 
-                    onClick={() => setMobileMenuOpen(false)}
-                    data-testid={`link-mobile-${link.label.toLowerCase()}`}
-                  >
-                    <Button
-                      variant="ghost"
-                      className={`w-full justify-start ${location === link.path ? "text-primary font-semibold bg-accent" : ""}`}
-                    >
-                      {link.label}
-                    </Button>
-                  </a>
-                </Link>
+                <Button
+                  key={link.path}
+                  variant="ghost"
+                  className={`w-full justify-start ${location === link.path ? "text-primary font-semibold bg-accent" : ""}`}
+                  onClick={() => setMobileMenuOpen(false)}
+                  data-testid={`link-mobile-${link.label.toLowerCase()}`}
+                  asChild
+                >
+                  <Link href={link.path}>{link.label}</Link>
+                </Button>
               ))}
             </div>
           </div>

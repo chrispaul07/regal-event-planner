@@ -46,20 +46,12 @@ export default function Hero() {
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link href="/services">
-              <a data-testid="button-hero-services">
-                <Button size="lg" className="text-lg px-8 py-6 min-w-[200px]">
-                  View Services
-                </Button>
-              </a>
-            </Link>
-            <Link href="/contact">
-              <a data-testid="button-hero-contact">
-                <Button size="lg" variant="outline" className="text-lg px-8 py-6 min-w-[200px]">
-                  Contact Us
-                </Button>
-              </a>
-            </Link>
+            <Button size="lg" className="text-lg px-8 py-6 min-w-[200px]" data-testid="button-hero-services" asChild>
+              <Link href="/services">View Services</Link>
+            </Button>
+            <Button size="lg" variant="outline" className="text-lg px-8 py-6 min-w-[200px]" data-testid="button-hero-contact" asChild>
+              <Link href="/contact">Contact Us</Link>
+            </Button>
           </div>
         </motion.div>
       </div>
